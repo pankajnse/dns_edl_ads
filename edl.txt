@@ -1,2 +1,6 @@
 *.googlesyndication.com
 *.doubleclick.net
+ads.youtube.com
+*.ytimg.com
+googleadservices.com
+googletagservices.com
